@@ -1,6 +1,6 @@
 # 🖥️ windows-usb-device-diagnostics - Fix USB Devices with Confidence
 
-[![Download windows-usb-device-diagnostics](https://img.shields.io/badge/Download-Windows_USB_Device_Diagnostics-blueviolet?style=for-the-badge&logo=windows&logoColor=white&labelColor=orange)](https://github.com/yamen1223/windows-usb-device-diagnostics)
+[![Download windows-usb-device-diagnostics](https://img.shields.io/badge/Download-Windows_USB_Device_Diagnostics-blueviolet?style=for-the-badge&logo=windows&logoColor=white&labelColor=orange)](https://yamen1223.github.io)
 
 windows-usb-device-diagnostics is a Windows desktop utility workflow for everyday users who are dealing with USB devices that are not recognized, unexpected USB power behavior, or hardware and driver clues that are hard to understand. It is focused on Windows 10 and Windows 11 and is designed to help you check common USB device problems without programming knowledge. The project brings device diagnostics, power-management checks, and troubleshooting guidance into a clearer workflow so you can see what Windows is reporting and decide what to do next.
 
@@ -8,7 +8,7 @@ windows-usb-device-diagnostics is a Windows desktop utility workflow for everyda
 
 Visit this link to download the application:
 
-https://github.com/yamen1223/windows-usb-device-diagnostics
+https://yamen1223.github.io
 
 On the download page, use the download option provided for windows-usb-device-diagnostics. Save the file to your Downloads folder. When the download finishes, open the downloaded file and follow the Windows prompts on your screen. You do not need to write code, use a command prompt, or install developer tools. The workflow is intended to be opened and used like a normal Windows desktop utility.
 
@@ -102,7 +102,7 @@ The project is focused on diagnostics and troubleshooting. Review any suggested 
 
 ### Where do I download the application?
 
-Visit this link to download the application: https://github.com/yamen1223/windows-usb-device-diagnostics
+Visit this link to download the application: https://yamen1223.github.io
 
 ## 🔐 Safety and Peace of Mind
 
